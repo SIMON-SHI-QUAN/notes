@@ -1,0 +1,12 @@
+{
+  "autoSaveInterval": 10,
+  "autoPullOnBoot": true,
+  "autoPushInterval": 10,
+  "commitMessage": "auto: {{numFiles}} files",
+  "commitAuto": true,
+  "pullBeforePush": true,
+  "listChangedFilesInMessageBody": false,
+  "showStatusBar": true,
+  "updateSubmodules": false,
+  "commitOnFileChange": false
+}
